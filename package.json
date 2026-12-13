@@ -1,0 +1,24 @@
+{
+  "name": "prom-qr-system",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PROM QR ticket management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "qrcode": "^1.5.4",
+    "uuid": "^11.1.0",
+    "xlsx": "^0.18.5",
+    "pg": "^8.16.3"
+  }
+}

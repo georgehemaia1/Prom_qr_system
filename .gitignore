@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+prom.db
+prom.db-shm
+prom.db-wal
